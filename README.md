@@ -1,7 +1,34 @@
-## Deploy a PyTorch model using Flask & Heroku
+# Number Classifier App
 
-Create and Deploy your first Deep Learning app! In this PyTorch tutorial we learn how to deploy our PyTorch model with Flask and Heroku.
-We create a simple Flask app with a REST API that returns the result as json data, and then we deploy it to Heroku. As an example PytTorch app we do digit classification, and at the end I show you how I draw my own digits and then predict it with our live running app.
+A simple Python web application that classifies handwritten digits (0–9) using a trained PyTorch model. Built with Flask, it provides a REST API endpoint for predictions.
 
-## Watch the Tutorial
-  [![Alt text](https://img.youtube.com/vi/bA7-DEtYCNM/hqdefault.jpg)](https://youtu.be/bA7-DEtYCNM)
+## Features
+
+- 📊 Handwritten digit classification with PyTorch
+- 🚀 Flask API endpoint for serving predictions
+- 🧪 Local test script (`test/test.py`) to quickly verify functionality
+- 📦 Ready-to-use requirements
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Solidx74/Number-Classifier-App.git
+cd Number-Classifier-App
+Setup a virtual environment
+python -m venv .venv
+.venv\Scripts\activate
+Install dependencies
+pip install -r requirements.txt
+Run the Flask server
+# Set the Flask app environment variable
+set FLASK_APP=app.py        # Windows
+export FLASK_APP=app.py     # Linux/macOS
+
+# Run the server
+flask run
+The server will start at http://127.0.0.1:5000/
+You can send requests to your API or test with test/test.py
+Run the test script
+python test/test.py
